@@ -1,5 +1,14 @@
+<<<<<<< HEAD
 node_modules/
 build/
 .git/
 .env
 *.log
+=======
+node_modules
+dist
+.git
+.env
+.env.local
+.env.*.local
+>>>>>>> 1e4bd6ca75d7d241cb1ac7206940367058e314b1

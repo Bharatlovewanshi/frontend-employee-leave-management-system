@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Dependencies
 node_modules/
@@ -40,3 +41,10 @@ coverage/
 # Temporary files
 *.tmp
 *.temp
+=======
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+>>>>>>> 1e4bd6ca75d7d241cb1ac7206940367058e314b1
