@@ -13,7 +13,7 @@ import { Navbar } from './components/Navbar';
 import { ProtectedRoute } from './components/ProtectedRoute';
 
 // Authentication
-import { Login } from './pages/Login';
+import { Login } from './pages/Login.jsx';
 
 // Admin pages
 import { AdminDashboard } from './pages/admin/AdminDashboard';
