@@ -8,17 +8,8 @@ export default defineConfig({
       include: /\.(js|jsx|ts|tsx)$/
     })
   ],
-  esbuild: {
-    loader: 'jsx',
-    include: /src\/.*\.js$/,
-    exclude: []
-  },
-  optimizeDeps: {
-    esbuildOptions: {
-      loader: {
-        '.js': 'jsx'
-      }
-    }
+  oxc: {
+    include: /\.(js|jsx|ts|tsx)$/
   },
   server: {
     port: 5173
