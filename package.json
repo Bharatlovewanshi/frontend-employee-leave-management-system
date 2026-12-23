@@ -1,45 +1,8 @@
+
 {
-<<<<<<< HEAD
   "name": "leave-portal-frontend",
   "version": "1.0.0",
   "private": true,
-  "dependencies": {
-    "axios": "^1.6.8",
-    "bootstrap": "^5.3.3",
-    "bootstrap-icons": "^1.11.3",
-    "jspdf": "^4.2.1",
-    "jspdf-autotable": "^5.0.9",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.22.3",
-    "react-scripts": "5.0.1"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "devDependencies": {
-    "yaml": "^2.9.1"
-  }
-}
-=======
-  "name": "admin-frontend",
-  "private": true,
-  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -48,13 +11,17 @@
   },
   "dependencies": {
     "axios": "^1.13.2",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.9.5"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.0.4",
-    "vite": "^8.3.6"
+    "vite": "^8.3.6",
+    "yaml": "^2.9.1"
   }
 }
->>>>>>> 1e4bd6ca75d7d241cb1ac7206940367058e314b1
