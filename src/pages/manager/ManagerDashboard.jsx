@@ -12,6 +12,7 @@ export const ManagerDashboard = () => {
 
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [pendingError, setPendingError] = useState('');
 
   const [assignedEmployees, setAssignedEmployees] = useState([]);
   const [employeesLoading, setEmployeesLoading] = useState(false);
@@ -125,6 +126,7 @@ export const ManagerDashboard = () => {
   const fetchDashboard = useCallback(async () => {
     setLoading(true);
     setError('');
+    setPendingError('');
 
     try {
       const results = await Promise.allSettled([
@@ -139,6 +141,13 @@ export const ManagerDashboard = () => {
         setPendingLeaves(getList(pendingResult.value));
       } else {
         console.error('Pending leaves:', pendingResult.reason);
+
+        const message =
+          pendingResult.reason?.response?.data?.message ||
+          pendingResult.reason?.message ||
+          'Unable to load pending leave requests. Please try again.';
+
+        setPendingError(message);
       }
 
       if (historyResult.status === 'fulfilled') {
@@ -444,7 +453,20 @@ export const ManagerDashboard = () => {
             </Link>
           </div>
 
-          {pendingCount === 0 ? (
+          {pendingError ? (
+            <div className="alert alert-danger border-0 rounded-3 mb-0">
+              <i className="bi bi-exclamation-circle me-2"></i>
+              {pendingError}
+              <button
+                type="button"
+                className="btn btn-sm btn-outline-danger ms-3"
+                onClick={fetchDashboard}
+                disabled={loading}
+              >
+                Retry
+              </button>
+            </div>
+          ) : pendingCount === 0 ? (
             <div className="text-center py-4">
               <i className="bi bi-check-circle text-success fs-1"></i>
               <h6 className="fw-bold mt-2">All caught up!</h6>
